@@ -45,7 +45,6 @@
 ## Selected Work
 
 - **[C++ DSA](https://github.com/sy8bsxm/DSA)** — Problem-solving practice and algorithm implementations.
-- **[GitHub Repositories](https://github.com/sy8bsxm?tab=repositories)** — Experiments, learning notes, and things I'm building.
 
 > I prefer projects that teach me how things work under the hood. More builds coming as I learn.
 
