@@ -42,6 +42,20 @@
 
 </div>
 
+## Coding Profiles
+
+<div align="center">
+
+<a href="https://leetcode.com/u/s1fra/" target="_blank" rel="noopener noreferrer">
+  <img src="https://leetcard.jacoblin.cool/s1fra?theme=dark&font=Baloo&ext=contest" width="48%" alt="LeetCode stats and contest rating for s1fra" />
+</a>
+&nbsp;
+<a href="https://codeforces.com/profile/s1fra" target="_blank" rel="noopener noreferrer">
+  <img src="https://codeforces-readme-stats.vercel.app/api/card?username=s1fra&theme=github_dark" width="48%" alt="Codeforces rating and stats for s1fra" />
+</a>
+
+</div>
+
 ## Selected Work
 
 - **[C++ DSA](https://github.com/sy8bsxm/DSA)** — Problem-solving practice and algorithm implementations.
