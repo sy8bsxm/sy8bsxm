@@ -6,9 +6,11 @@
 
 <img src="./luffy.gif" width="900" height="350" alt="Luffy" />
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syed-basim-ali-2a5038413)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/sydbasim)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sy8bsxm@gmail.com)
+<a href="https://www.linkedin.com/in/syed-basim-ali-2a5038413"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="42" height="42" alt="LinkedIn" /></a>
+&nbsp;&nbsp;
+<a href="https://x.com/sydbasim"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="42" height="42" alt="X" /></a>
+&nbsp;&nbsp;
+<a href="mailto:sy8bsxm@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="42" height="42" alt="Email" /></a>
 
 </div>
 
