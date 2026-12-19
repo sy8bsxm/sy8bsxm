@@ -1,36 +1,68 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/sy8bsxm/sy8bsxm/output/pacman-contribution-graph-dark.svg" />
+<div align="center">
+
+# hey, i'm basim 👋
+
+**building things, learning systems, and figuring it out one commit at a time.**
+
+<img src="./luffy.gif" width="900" alt="Luffy" />
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syed-basim-ali-2a5038413)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/needbiryani)
+
+</div>
+
+---
+
+## about me
+
+- 🎓 B.Tech student exploring software engineering and systems.
+- 🧠 Practising **C++ and data structures & algorithms**.
+- 🛠️ Learning **Go** by building backend projects.
+- ☁️ Interested in cloud infrastructure, distributed systems, and open source.
+- 🌱 currently growing, one commit at a time.
+
+## what i'm working on
+
+| Focus | Current direction |
+|---|---|
+| Problem solving | C++ · DSA |
+| Development | Go · Backend APIs |
+| Systems | Linux · Networking · Concurrency |
+| Infrastructure | Docker · Kubernetes fundamentals |
+| Open source | Learning to contribute and collaborate |
+
+## tech i'm exploring
+
+<p>
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
 </p>
 
-<p align="center">
-  <img src="./luffy.gif" width="900" height="350"/>
-</p>
+## selected work
 
-  
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=sy8bsxm&label=Profile%20views&color=00FF9F&style=flat-square" alt="profile views" />
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/Rust-%23000000.svg?style=flat&logo=rust&logoColor=white" />
-<img src="https://img.shields.io/badge/Bitcoin-%23F7931A.svg?style=flat&logo=bitcoin&logoColor=white" />
-</p>
+- **[C++ DSA](https://github.com/sy8bsxm/DSA)** — problem-solving practice and algorithm implementations.
+- **[GitHub repositories](https://github.com/sy8bsxm?tab=repositories)** — experiments, learning notes, and things I'm building.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/syed-basim-ali-2a5038413" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://x.com/needbiryani" style="text-decoration: none;">
-    <img src="https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=x&logoColor=white" />
-  </a>
-</p>
+> I prefer projects that teach me how things work under the hood. More builds coming as I learn.
 
-<br>
+## GitHub activity
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sy8bsxm&theme=tokyonight" />
-</p>
+<div align="center">
 
-<br>
+<img src="https://streak-stats.demolab.com/?user=sy8bsxm&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
-<p align="center">
-  <sub>high🍃</sub>
-</p>
+<img src="https://raw.githubusercontent.com/sy8bsxm/sy8bsxm/output/pacman-contribution-graph-dark.svg" alt="Pac-Man contribution graph" />
+
+</div>
+
+---
+
+<div align="center">
+
+<sub>high🍃 · stay curious, keep building.</sub>
+
+</div>
