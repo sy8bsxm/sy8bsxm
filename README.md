@@ -6,9 +6,9 @@
 
 <img src="./luffy.gif" width="900" height="350" alt="Luffy" />
 
-<a href="https://www.linkedin.com/in/syed-basim-ali-2a5038413"><img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="42" height="42" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/syed-basim-ali-2a5038413/" target="_blank" rel="noopener noreferrer"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="42" height="42" alt="LinkedIn" /></a>
 &nbsp;&nbsp;
-<a href="https://x.com/sydbasim"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="42" height="42" alt="X" /></a>
+<a href="https://x.com/sydbasim" target="_blank" rel="noopener noreferrer"><img src="https://cdn.simpleicons.org/x/FFFFFF" width="42" height="42" alt="X" /></a>
 &nbsp;&nbsp;
 <a href="mailto:sy8bsxm@gmail.com"><img src="https://cdn.simpleicons.org/gmail/EA4335" width="42" height="42" alt="Email" /></a>
 
