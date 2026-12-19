@@ -1,10 +1,10 @@
 <div align="center">
 
-# hey, i'm basim 👋
+# Hi, I'm Basim 👋
 
-**building things, learning systems, and figuring it out one commit at a time.**
+**Building things, learning systems, and figuring it out one commit at a time.**
 
-<img src="./luffy.gif" width="900" alt="Luffy" />
+<img src="./luffy.gif" width="900" height="350" alt="Luffy" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syed-basim-ali-2a5038413)
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/needbiryani)
@@ -13,17 +13,17 @@
 
 ---
 
-## about me
+## About Me
 
 - 🎓 B.Tech student exploring software engineering and systems.
 - 🧠 Practising **C++ and data structures & algorithms**.
 - 🛠️ Learning **Go** by building backend projects.
 - ☁️ Interested in cloud infrastructure, distributed systems, and open source.
-- 🌱 currently growing, one commit at a time.
+- 🌱 Currently growing, one commit at a time.
 
-## what i'm working on
+## What I'm Working On
 
-| Focus | Current direction |
+| Focus | Current Direction |
 |---|---|
 | Problem solving | C++ · DSA |
 | Development | Go · Backend APIs |
@@ -31,7 +31,7 @@
 | Infrastructure | Docker · Kubernetes fundamentals |
 | Open source | Learning to contribute and collaborate |
 
-## tech i'm exploring
+## Tech I'm Exploring
 
 <p>
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
@@ -42,14 +42,14 @@
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes" />
 </p>
 
-## selected work
+## Selected Work
 
-- **[C++ DSA](https://github.com/sy8bsxm/DSA)** — problem-solving practice and algorithm implementations.
-- **[GitHub repositories](https://github.com/sy8bsxm?tab=repositories)** — experiments, learning notes, and things I'm building.
+- **[C++ DSA](https://github.com/sy8bsxm/DSA)** — Problem-solving practice and algorithm implementations.
+- **[GitHub Repositories](https://github.com/sy8bsxm?tab=repositories)** — Experiments, learning notes, and things I'm building.
 
 > I prefer projects that teach me how things work under the hood. More builds coming as I learn.
 
-## GitHub activity
+## GitHub Activity
 
 <div align="center">
 
@@ -63,6 +63,6 @@
 
 <div align="center">
 
-<sub>high🍃 · stay curious, keep building.</sub>
+<sub>high🍃 · Stay curious, keep building.</sub>
 
 </div>
